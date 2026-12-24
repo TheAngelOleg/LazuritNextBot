@@ -1,0 +1,10 @@
+{
+  "title": "Лазурит NextBot",
+  "type": "npc",
+  "tags": [
+    "fun",
+    "npc"
+  ],
+  "ignore": [],
+  "description": "Лазурит — NextBot NPC для Garry’s Mod."
+}
